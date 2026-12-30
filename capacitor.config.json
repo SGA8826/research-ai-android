@@ -1,0 +1,6 @@
+{
+  "appId": "com.researchai.app",
+  "appName": "Research AI",
+  "webDir": "static",
+  "bundledWebRuntime": false
+}
