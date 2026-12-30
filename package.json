@@ -1,0 +1,15 @@
+{
+  "name": "research-ai-android",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.1.2",
+    "@capacitor/core": "6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.1.2"
+  }
+}
